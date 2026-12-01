@@ -199,6 +199,8 @@ pub fn find_claude() -> Option<PathBuf> {
                 let d = PathBuf::from(d);
                 dirs.push(d.join("Programs").join("claude"));
                 dirs.push(d.join("npm"));
+                // winget puts a link to portable apps here.
+                dirs.push(d.join("Microsoft").join("WinGet").join("Links"));
             }
         }
     } else {

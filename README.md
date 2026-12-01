@@ -62,7 +62,7 @@ cargo build --release --manifest-path sat-quiz\Cargo.toml
 ```
 
 - **Start-menu or desktop shortcut:** right-click `sat-quiz\target\release\sat-quiz.exe` → *Send to → Desktop (create shortcut)*. The app finds its practice folder from the exe's location, so the shortcut works from anywhere.
-- **Claude Code not found?** If `claude` was installed with npm, that works too. Otherwise set the path explicitly: `setx SAT_QUIZ_CLAUDE "C:\path\to\claude.exe"`, then restart the app.
+- **Claude Code not found?** Run `claude` once in a new PowerShell window to log in, then restart the app. The native installer, winget and npm installs are all detected. Otherwise set the path explicitly: `setx SAT_QUIZ_CLAUDE "C:\path\to\claude.exe"`, then restart the app.
 - Windows support is new and has been compile-checked, but it hasn't been tested much on real machines. If something breaks, please open an issue.
 
 ## Using it
