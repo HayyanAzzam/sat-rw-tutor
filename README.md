@@ -45,9 +45,16 @@ On a minimal Debian or Ubuntu system, the GUI may need `libxkbcommon-dev libwayl
 
 ## Install and run on Windows
 
-In **PowerShell**:
+First install the C++ build tools (one time, about 6 GB). Without them the build fails with ``linker `link.exe` not found``:
 
 ```powershell
+winget install Microsoft.VisualStudio.2022.BuildTools --override "--wait --passive --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
+```
+
+Then close the window, open a **new, normal (non-Administrator) PowerShell**, and run the following. An Administrator window starts in `C:\Windows\system32`, which is the wrong place for this folder.
+
+```powershell
+cd ~
 git clone https://github.com/HayyanAzzam/sat-rw-tutor.git
 cd sat-rw-tutor
 cargo build --release --manifest-path sat-quiz\Cargo.toml
