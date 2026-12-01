@@ -1,0 +1,25 @@
+# ---- Personal practice data: never committed ----
+# Your progress, sets, answers, results, notes and flashcards stay on your machine.
+/state/*
+!/state/.gitkeep
+/rounds/*
+!/rounds/.gitkeep
+/practice/*
+!/practice/.gitkeep
+/study/*
+!/study/notes/
+/study/notes/*
+!/study/notes/.gitkeep
+
+# ---- Build output ----
+/sat-quiz/target/
+
+# ---- Editor / tool folders ----
+.obsidian/
+.claude/
+.vscode/
+.idea/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,116 @@
+{
+  "round": 1,
+  "difficulty": "medium",
+  "questions": [
+    {
+      "n": 1,
+      "passage": "Ecologist Mara Lindqvist expected that honeybee colonies kept on city rooftops would struggle, given the scattered patches of flowers available in dense neighborhoods. Her three-year survey, however, found that rooftop colonies produced honey yields that were ______ those of colonies on nearby farmland, differing by less than five percent on average.",
+      "question": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": {
+        "A": "inferior to",
+        "B": "independent of",
+        "C": "comparable to",
+        "D": "derived from"
+      }
+    },
+    {
+      "n": 2,
+      "passage": "Historian Tomas Okafor argues that the private letters of nineteenth-century shipping clerks, long dismissed as routine paperwork, are in fact a rich source for understanding everyday commerce. Because the clerks recorded prices, delays, and disputes in ______ detail, often noting the exact hour a cargo was unloaded, their letters allow researchers to reconstruct trade patterns that official records omit.",
+      "question": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": {
+        "A": "meticulous",
+        "B": "cursory",
+        "C": "embellished",
+        "D": "anonymous"
+      }
+    },
+    {
+      "n": 3,
+      "passage": "**Text 1**\nConservation biologist Ilse Brandt contends that reintroducing large grazing animals, such as wild cattle, to abandoned European farmland is the most effective way to restore plant diversity. Grazers, she notes, trample dense shrubs and keep grasslands open, creating conditions in which many rare wildflowers thrive.\n\n**Text 2**\nEcologist Rafael Moreno agrees that grazers can open up overgrown land, but he cautions that their effect depends heavily on how many animals are present. In plots he studied, moderate numbers of grazers increased wildflower diversity, whereas high numbers stripped vegetation so thoroughly that diversity fell below that of ungrazed plots.",
+      "question": "Based on the texts, how would Moreno (Text 2) most likely respond to Brandt's claim (Text 1)?",
+      "choices": {
+        "A": "He would argue that grazers have no measurable effect on plant diversity.",
+        "B": "He would reject the claim on the grounds that wild cattle are poorly suited to abandoned farmland.",
+        "C": "He would agree that grazers keep grasslands open but argue that rare wildflowers generally fare better on ungrazed land.",
+        "D": "He would suggest that the claim is too broad, since grazing appears to benefit plant diversity only when the number of grazers is limited."
+      }
+    },
+    {
+      "n": 4,
+      "passage": "Many songbirds living near busy roads sing at higher pitches than members of the same species in quieter areas, a pattern researchers once attributed solely to birds adjusting their songs to be heard over low-frequency traffic noise. A study by biologist Hana Sorensen complicates this explanation. Sorensen found that young birds raised in quiet aviaries but exposed to recordings of high-pitched adult songs from roadside populations also sang at higher pitches as adults, even though no traffic noise was present. Learning from older birds, then, may help maintain the higher-pitched songs.",
+      "question": "Which choice best states the main idea of the text?",
+      "choices": {
+        "A": "Traffic noise has no effect on the pitch of songbirds' songs.",
+        "B": "Higher-pitched songs in roadside birds may persist partly because young birds learn them, not only because birds adjust to noise.",
+        "C": "Young songbirds raised in aviaries sing at higher pitches than songbirds raised in the wild.",
+        "D": "Songbirds near busy roads sing more loudly than members of the same species in quieter areas."
+      }
+    },
+    {
+      "n": 5,
+      "passage": "Archaeologist Daniel Achterberg has proposed that a set of small clay tokens found at a Bronze Age settlement were used to keep track of stored goods rather than as pieces in a game. He notes that the tokens come in several distinct shapes and that each shape appears in different quantities across the site.",
+      "question": "Which finding, if true, would most directly support Achterberg's hypothesis?",
+      "choices": {
+        "A": "Tokens of a particular shape are found most often in storerooms alongside the remains of a specific commodity, such as jars of grain.",
+        "B": "The tokens are made of the same clay as the cooking pots found at the settlement.",
+        "C": "Tokens similar to those at the settlement have been found at several other Bronze Age sites in the region.",
+        "D": "Many of the tokens show signs of wear consistent with being handled frequently."
+      }
+    },
+    {
+      "n": 6,
+      "passage": "\"Lantern Season\" is a poem by Clara Wexley (an original text written for this practice set). In the poem, the speaker expresses a sense that a once-familiar hometown has become strange after a long absence.",
+      "question": "Which quotation from \"Lantern Season\" most effectively illustrates the claim?",
+      "choices": {
+        "A": "\"The river still runs where it always ran, / brown and patient under the mill.\"",
+        "B": "\"I carried the town in my coat for years, / a folded map I seldom opened.\"",
+        "C": "\"The lanterns are lit as they were in my youth, / one for each house on the hill.\"",
+        "D": "\"Each street I once knew by name now turns / a corner I do not remember.\""
+      }
+    },
+    {
+      "n": 7,
+      "passage": "**Average Daily Water Use per Plant (liters)**\n\n| Crop    | Drip irrigation | Sprinkler irrigation |\n|---------|-----------------|----------------------|\n| Tomato  | 1.8             | 3.1                  |\n| Pepper  | 1.5             | 2.9                  |\n| Lettuce | 0.9             | 1.0                  |\n| Squash  | 2.4             | 4.2                  |\n\nAgricultural scientist Priya Raman compared two irrigation methods on four crops at a research farm. She concluded that switching from sprinkler to drip irrigation would conserve substantially more water for some crops than for others, noting that ______",
+      "question": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": {
+        "A": "drip irrigation used less water than sprinkler irrigation for every crop in the study.",
+        "B": "squash required more water than any other crop under both irrigation methods.",
+        "C": "drip irrigation reduced daily water use for squash by 1.8 liters per plant but for lettuce by only 0.1 liters per plant.",
+        "D": "lettuce under sprinkler irrigation used less water than tomato under drip irrigation."
+      }
+    },
+    {
+      "n": 8,
+      "passage": "The mangrove forests along tropical coastlines serve as nurseries for many fish species. Their tangled roots shelter young fish from ______ once the fish grow large enough, they leave the roots for open water.",
+      "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": {
+        "A": "predators,",
+        "B": "predators;",
+        "C": "predators",
+        "D": "predators, which"
+      }
+    },
+    {
+      "n": 9,
+      "passage": "The painter Ines Varga, whose large canvases depict abandoned factories in muted ______ spent much of her early career working as a draftsperson for an engineering firm.",
+      "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": {
+        "A": "grays;",
+        "B": "grays",
+        "C": "grays—",
+        "D": "grays,"
+      }
+    },
+    {
+      "n": 10,
+      "passage": "Many early mapmakers filled unexplored regions of their charts with drawings of sea creatures. Historian Yusuf Adeyemi argues that these images served a practical purpose: they marked where the mapmaker's reliable information ended. A blank area, Adeyemi notes, might have suggested open, navigable water. ______ an illustration warned sailors that the region was simply unknown.",
+      "question": "Which choice completes the text with the most logical transition?",
+      "choices": {
+        "A": "In contrast,",
+        "B": "Similarly,",
+        "C": "Therefore,",
+        "D": "For example,"
+      }
+    }
+  ]
+}

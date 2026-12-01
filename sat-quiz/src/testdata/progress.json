@@ -1,0 +1,17 @@
+{
+  "round": 1,
+  "difficulty": "medium",
+  "types": {
+    "words_in_context": { "attempts": 3, "correct": 1, "recent": [0, 1, 0], "status": "weak" },
+    "text_structure_purpose": { "attempts": 2, "correct": 2, "recent": [1, 1], "status": "ok" },
+    "cross_text": { "attempts": 1, "correct": 1, "recent": [1], "status": "ok" },
+    "central_idea": { "attempts": 1, "correct": 1, "recent": [1], "status": "ok" },
+    "evidence_textual": { "attempts": 2, "correct": 0, "recent": [0, 0], "status": "weak" },
+    "evidence_quantitative": { "attempts": 1, "correct": 1, "recent": [1], "status": "ok" },
+    "inference": { "attempts": 2, "correct": 2, "recent": [1, 1], "status": "ok" },
+    "boundaries": { "attempts": 2, "correct": 1, "recent": [1, 0], "status": "weak" },
+    "form_structure_sense": { "attempts": 2, "correct": 2, "recent": [1, 1], "status": "ok" },
+    "transitions": { "attempts": 4, "correct": 4, "recent": [1, 1, 1, 1], "status": "mastered" },
+    "rhetorical_synthesis": { "attempts": 2, "correct": 2, "recent": [1, 1], "status": "ok" }
+  }
+}

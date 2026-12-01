@@ -1,0 +1,16 @@
+{
+  "round": 1,
+  "difficulty": "medium",
+  "answers": {
+    "1":  { "answer": "C", "type": "words_in_context",      "topic": "rooftop honeybee yields",          "explanation": "'However' + 'differing by less than five percent' means yields were similar, i.e., comparable; 'inferior' is the expectation the text overturns." },
+    "2":  { "answer": "A", "type": "words_in_context",      "topic": "shipping clerks' letters",         "explanation": "Noting the exact hour of unloading signals careful, precise detail: meticulous. 'Cursory' is the opposite; 'embellished' contradicts reliability." },
+    "3":  { "answer": "D", "type": "cross_text",            "topic": "grazers and rewilding",            "explanation": "Moreno found benefits at moderate density but losses at high density, so Brandt's unqualified claim is too broad. C overstates: ungrazed plots beat only high-density plots." },
+    "4":  { "answer": "B", "type": "central_idea",          "topic": "roadside songbird pitch",          "explanation": "Text says learning, 'not just' noise adjustment, may maintain high pitch. A overstates (noise still matters); D swaps pitch for loudness." },
+    "5":  { "answer": "A", "type": "evidence_textual",      "topic": "Bronze Age clay tokens",           "explanation": "Linking a token shape to a specific stored commodity directly supports record-keeping. D's wear fits game pieces too, so it doesn't distinguish the hypotheses." },
+    "6":  { "answer": "D", "type": "evidence_textual",      "topic": "poem: returning to hometown",      "explanation": "Known streets now lead to unremembered corners = familiar made strange. A and C show unchanged familiarity; B shows absence but not strangeness." },
+    "7":  { "answer": "C", "type": "evidence_quantitative", "topic": "drip vs sprinkler irrigation",     "explanation": "Claim is about differing savings across crops; C compares savings (4.2-2.4=1.8 vs 1.0-0.9=0.1). A is true but shows no difference between crops; B is the wrong variable." },
+    "8":  { "answer": "B", "type": "boundaries",            "topic": "mangrove fish nurseries",          "explanation": "Two independent clauses: a semicolon joins them. A is a comma splice; C is a run-on; D creates an ungrammatical relative clause." },
+    "9":  { "answer": "D", "type": "boundaries",            "topic": "painter Ines Varga",               "explanation": "Nonessential clause opened with a comma after 'Varga' must close with a comma. C mismatches comma/dash; A and B fail to close it properly." },
+    "10": { "answer": "A", "type": "transitions",           "topic": "sea monsters on old maps",         "explanation": "A blank area suggesting open water is contrasted with an illustration signaling the unknown: 'In contrast.'" }
+  }
+}
