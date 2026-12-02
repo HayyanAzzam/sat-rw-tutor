@@ -730,11 +730,76 @@ fn secondary_button(text: &str) -> egui::Button<'_> {
 }
 
 fn markdown(ui: &mut egui::Ui, md: &mut CommonMarkCache, id: impl egui::AsIdSalt, text: &str) {
-    // CommonMark has no underline; show <u>…</u> (SAT "underlined" sentences) as bold.
-    let text = text.replace("<u>", "**").replace("</u>", "**");
+    // CommonMark has no underline, so paragraphs with <u>…</u> (SAT "underlined"
+    // sentences) are laid out by hand; everything else goes through the viewer.
+    if !text.contains("<u>") {
+        ui.push_id(id, |ui| {
+            CommonMarkViewer::new().show(ui, md, text);
+        });
+        return;
+    }
     ui.push_id(id, |ui| {
-        CommonMarkViewer::new().show(ui, md, &text);
+        let mut rest = String::new();
+        let flush = |ui: &mut egui::Ui, md: &mut CommonMarkCache, rest: &mut String, k: usize| {
+            if !rest.trim().is_empty() {
+                ui.push_id(k, |ui| CommonMarkViewer::new().show(ui, md, rest));
+            }
+            rest.clear();
+        };
+        for (k, para) in text.split("\n\n").enumerate() {
+            if para.contains("<u>") {
+                flush(ui, md, &mut rest, k);
+                ui.label(underlined_job(para.trim()));
+                ui.add_space(6.0);
+            } else {
+                rest.push_str(para);
+                rest.push_str("\n\n");
+            }
+        }
+        flush(ui, md, &mut rest, usize::MAX);
     });
+}
+
+/// One paragraph with `<u>…</u>` underlined and `**…**` bold.
+fn underlined_job(para: &str) -> egui::text::LayoutJob {
+    let mut job = egui::text::LayoutJob::default();
+    let (mut under, mut bold) = (false, false);
+    let push = |job: &mut egui::text::LayoutJob, s: &str, under: bool, bold: bool| {
+        if s.is_empty() {
+            return;
+        }
+        let family = if bold { FontFamily::Name(BOLD.into()) } else { FontFamily::Proportional };
+        let format = egui::TextFormat {
+            font_id: FontId::new(16.5, family),
+            color: TEXT,
+            underline: if under { Stroke::new(1.5, TEXT) } else { Stroke::NONE },
+            ..Default::default()
+        };
+        job.append(&s.replace('\n', " "), 0.0, format);
+    };
+    let mut s = para;
+    while !s.is_empty() {
+        let next = ["<u>", "</u>", "**"]
+            .iter()
+            .filter_map(|t| s.find(t).map(|i| (i, *t)))
+            .min_by_key(|(i, _)| *i);
+        match next {
+            Some((i, tag)) => {
+                push(&mut job, &s[..i], under, bold);
+                match tag {
+                    "<u>" => under = true,
+                    "</u>" => under = false,
+                    _ => bold = !bold,
+                }
+                s = &s[i + tag.len()..];
+            }
+            None => {
+                push(&mut job, s, under, bold);
+                s = "";
+            }
+        }
+    }
+    job
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -2096,4 +2161,22 @@ fn flashcards_ui(ui: &mut egui::Ui, f: &mut FlashState, base: &Path) -> Action {
             });
         });
     action
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn underlines_only_the_marked_sentence() {
+        let job = underlined_job("Trees cool streets. <u>Roots crack **sidewalks**.</u> But\nnot always.");
+        let under: String = job
+            .sections
+            .iter()
+            .filter(|s| s.format.underline != Stroke::NONE)
+            .map(|s| &job.text[s.byte_range.start.0..s.byte_range.end.0])
+            .collect();
+        assert_eq!(under, "Roots crack sidewalks.");
+        assert_eq!(job.text, "Trees cool streets. Roots crack sidewalks. But not always.");
+    }
 }

@@ -122,7 +122,7 @@ state/  rounds/  practice/  study/     your data (created as you practice, gitig
 
 ```sh
 cd sat-quiz
-cargo test                                   # 20 tests; no Claude calls or network needed
+cargo test                                   # 21 tests; no Claude calls or network needed
 cargo clippy --all-targets -- -D warnings
 cargo clippy --target x86_64-pc-windows-msvc --all-targets -- -D warnings   # Windows check from Linux
 ```
